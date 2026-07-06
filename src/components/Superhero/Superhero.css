@@ -1,0 +1,41 @@
+.superhero {
+    background-color: #f1f1f1;
+    padding: 17px;
+}
+
+.superhero h2{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.superhero img{
+    width: 15vw;
+    margin: 0 auto 15px auto;
+    display: block;
+    border-radius: 50%;
+    height: 15vw;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid #ccc;
+}
+
+.read-more {
+    font-weight: bold;
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.read-more:hover{
+    color: #ed1d24;
+}
+
+.superheroPrefere {
+    background-color: #b0eda8;
+    color: rgb(10, 7, 7);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    border: 2px solid rgb(182, 227, 142);
+}

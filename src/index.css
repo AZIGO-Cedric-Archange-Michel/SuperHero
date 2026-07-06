@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(8, 8, 84);
+    border: 2px solid white;
+}
+
+#buton{
+    width: 150px;
+    height: 35px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 2px solid blue;
+}
